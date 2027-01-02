@@ -1,75 +1,53 @@
-<!-- Visitor -->
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=MAHMETT.MAHMETT&"  />
-</div>
 
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=MAHMETT&fontSize=60&fontColor=ffffff" width="100%" alt="MAHMETT" />
 
-<!-- Title -->
+<img src="https://raw.githubusercontent.com/MAHMETT/MAHMETT/main/public/images/Photo%20Profil%20Muhamat%20Jayakusuma.jpg" width="140" height="140" style="border-radius:50%" alt="Foto MAHMETT" />
 
-<h1 align="center">Hi Everyone 👋</h1>
+<h1 align="center">Halo, aku MAHMETT 👋</h1>
 
-###
-
-<!-- About Me -->
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm a programmer who is a web front-end and back-end developer. The nickname for my programmer name is <strong>MAHMETT</strong>. I'm a relaxed programmer. I have used various programming languages and various popular frameworks. </p>
-
-###
-
-<!-- Leanguage and tools -->
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <a href="#html5">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
+<a href="https://github.com/MAHMETT">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=AI-Native+Fullstack+Engineer;Building+%26+Shipping+End-to-End+Products;via+Agentic+Workflows" alt="Typing SVG" />
 </a>
-    <img width="12" />
-        <a href="#css3">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo" />
-        </a>    
-    <img width="12" />  
-        <a href="#javascript"           >
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo " />
-</a>    
-<img width="12" />  
-    <a href="#typescript"           >
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo " />
-</a>
-    <img width="12" />
-        <a href="#php">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo" />
-    </a>
-    <img width="12" />
-        <a href="#react">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-    </a>
-    <img width="12" />
-        <a href="#nextjs">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo" />
-    </a>
-    <img width="12" />
-        <a href="#laravel">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
-    </a>
 
 </div>
 
-###
+## 👩‍💻 Tentang Saya
 
-<!-- <h3 align="left">🔥   My Stats :</h3> -->
+Programmer yang sekarang fokus membangun produk dari ujung ke ujung dengan bantuan AI. Aku bekerja lewat alur agen: merancang, menulis kode, lalu mengirimkannya sampai jalan. Sehari-hari aku pakai OpenCode, Codex, dan Claude, di laptop Cachy OS dengan Zen Browser.
 
-###
+## 🛠 Tools
 
-<!-- <a href="#readme-top">
-    <img src="https://raw.githubusercontent.com/MAHMETT/MAHMETT/output/snake.svg" alt="Snake animation" />
-</a> -->
+<div align="center">
 
-###
+![OpenCode](https://img.shields.io/badge/OpenCode-1a1a1a?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-1a1a1a?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-1a1a1a?style=for-the-badge)
+![Zen Browser](https://img.shields.io/badge/Zen%20Browser-1a1a1a?style=for-the-badge)
+![Cachy OS](https://img.shields.io/badge/Cachy%20OS-1a1a1a?style=for-the-badge)
+
+</div>
+
+## 📊 Statistik
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MAHMETT&theme=github_dark" alt="Statistik GitHub MAHMETT" />
+
+<img src="https://streak-stats.demolab.com/?user=MAHMETT&theme=github-dark" alt="Streak GitHub MAHMETT" />
+
+</div>
+
+## 🐍 Kontribusi
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MAHMETT/MAHMETT/output/snake.svg" alt="Animasi ular" />
+
+</div>
+
+<div align="center">
+
+![Visitor](https://komarev.com/ghpvc/?username=MAHMETT&style=flat&color=blue)
+
+</div>
