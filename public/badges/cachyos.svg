@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" viewBox="0 0 101 28" role="img" aria-label="Cachy OS">
+  <title>Cachy OS</title>
+  <rect width="101" height="28" rx="4" fill="#38BDF8"/>
+  <svg x="10" y="6.5" width="15" height="15" viewBox="0 0 24 24" fill="#0B3A53" fill-rule="evenodd"><path d="M5.301 2.646 0 11.771l5.541 9.583h11.486l2.904-5.017H8.102l-2.56-4.429L8.067 7.54h6.063l2.83-4.893ZM20.058 4.12a.748.748 0 0 0 0 1.496.748.748 0 0 0 0-1.496m-1.983 4.303a1.45 1.45 0 0 0 0 2.9 1.45 1.45 0 0 0 0-2.9m4.02 3.98a1.904 1.904 0 0 0 0 3.809 1.904 1.904 0 0 0 0-3.81"/></svg>
+  <text x="31" y="18.5" font-family="Fira Code, ui-monospace, monospace" font-size="12" font-weight="700" fill="#0B3A53">Cachy OS</text>
+</svg>

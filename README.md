@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1b2f3a&height=170&section=header&text=MAHMETT&fontSize=70&fontColor=e8b9a6&fontAlignY=50&animation=fadeIn" width="100%" alt="MAHMETT" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=170&section=header&text=MAHMETT&fontSize=70&fontColor=0284C7&fontAlignY=50&animation=fadeIn" width="100%" alt="MAHMETT" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=EDC3B2&center=true&vCenter=true&width=700&lines=AI-Native+Fullstack+Engineer;Building+%26+Shipping+End-to-End+Products;via+Agentic+Workflows" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1C5666&center=true&vCenter=true&width=700&lines=AI-Native+Fullstack+Engineer;Building+%26+Shipping+End-to-End+Products;via+Agentic+Workflows" alt="AI-Native Fullstack Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=AI-Native+Fullstack+Engineer;Building+%26+Shipping+End-to-End+Products;via+Agentic+Workflows" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0369A1&center=true&vCenter=true&width=700&lines=AI-Native+Fullstack+Engineer;Building+%26+Shipping+End-to-End+Products;via+Agentic+Workflows" alt="AI-Native Fullstack Engineer" />
 </picture>
 
 </div>
@@ -17,11 +17,11 @@ Programmer yang sekarang fokus membangun produk dari ujung ke ujung dengan bantu
 
 <div align="center">
 
-![OpenCode](https://img.shields.io/badge/OpenCode-2F6F85?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-2F6F85?style=flat-square)
-![Claude](https://img.shields.io/badge/Claude-2F6F85?style=flat-square)
-![Zen Browser](https://img.shields.io/badge/Zen%20Browser-2F6F85?style=flat-square)
-![Cachy OS](https://img.shields.io/badge/Cachy%20OS-2F6F85?style=flat-square)
+![OpenCode](public/badges/opencode.svg)
+![Codex](public/badges/codex.svg)
+![Claude](public/badges/claude.svg)
+![Zen Browser](public/badges/zenbrowser.svg)
+![Cachy OS](public/badges/cachyos.svg)
 
 </div>
 
@@ -35,8 +35,8 @@ Programmer yang sekarang fokus membangun produk dari ujung ke ujung dengan bantu
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MAHMETT&theme=github-dark&hide_border=true" />
-  <img src="https://streak-stats.demolab.com/?user=MAHMETT&theme=default&hide_border=true" alt="Streak GitHub MAHMETT" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MAHMETT&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=94A3B8" />
+  <img src="https://streak-stats.demolab.com/?user=MAHMETT&hide_border=true&background=FFFFFF&stroke=0369A1&ring=38BDF8&fire=0369A1&currStreakNum=0B3A53&sideNums=0B3A53&currStreakLabel=0369A1&sideLabels=0369A1&dates=334155" alt="Streak GitHub MAHMETT" />
 </picture>
 
 </div>
@@ -47,6 +47,6 @@ Programmer yang sekarang fokus membangun produk dari ujung ke ujung dengan bantu
 
 <img src="https://raw.githubusercontent.com/MAHMETT/MAHMETT/output/snake.svg" alt="Animasi ular" />
 
-![Visitor](https://komarev.com/ghpvc/?username=MAHMETT&style=flat-square&color=2f6f85)
+![Visitor](https://komarev.com/ghpvc/?username=MAHMETT&style=flat-square&color=0369a1)
 
 </div>
