@@ -11,7 +11,7 @@
 
 ## Tentang
 
-Programmer yang sekarang fokus membangun produk dari ujung ke ujung dengan bantuan AI. Aku bekerja lewat alur agen: merancang, menulis kode, lalu mengirimkannya sampai jalan. Sehari-hari aku pakai OpenCode, Codex, dan Claude, di laptop Cachy OS dengan Zen Browser.
+AI-Native Fullstack Engineer. Aku pegang produk dari gagasan sampai rilis: merancang arsitektur, menulis kode, lalu mengirimkannya ke pengguna. Agen AI jalan di seluruh alur kerjaku lewat OpenCode, Codex, dan Claude, di Cachy OS dengan Zen Browser.
 
 ## Tools
 
