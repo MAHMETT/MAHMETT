@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=170&section=header&text=MAHMETT&fontSize=70&fontColor=0284C7&fontAlignY=50&animation=fadeIn" width="100%" alt="MAHMETT" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0284C7&height=170&section=header&text=MAHMETT&fontSize=70&fontColor=FFFDF7&fontAlignY=50&animation=fadeIn" width="100%" alt="MAHMETT" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=AI-Native+Fullstack+Engineer;Building+%26+Shipping+End-to-End+Products;via+Agentic+Workflows" />
